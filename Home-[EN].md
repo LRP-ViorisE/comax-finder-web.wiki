@@ -15,11 +15,11 @@ The COMAX details are stored in a JSON file available in the source code or you 
 To use comax-finder-web, follow these steps:
 
 1. Input the required parameters in the form:
-   - Wall height
-   - Rebar overall diameter
-   - Rebar overall spacing
-   - First wall to get cast thickness
-   - Second wall to get cast thickness
+   - Wall height [cm]
+   - Rebar overall diameter [mm]
+   - Rebar overall spacing [mm]
+   - First wall to get cast thickness [mm]
+   - Second wall to get cast thickness [mm]
 
 2. The app will then choose the most suitable COMAX box based on your input.
 
